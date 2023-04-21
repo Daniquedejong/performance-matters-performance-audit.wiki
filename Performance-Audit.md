@@ -14,7 +14,7 @@ De resultaten op desktop versie zijn te zien via deze [link](https://pagespeed.w
 ### LCP
 LCP betekent Largest Contentful Paint. LCP rapporteert dus eigenlijk de weergavetijd van de grootste afbeelding of tekstblok dat zichtbaar is in de viewport, ten opzichte van het moment waarop de pagina geladen werd. <br>
 Voor een goede gebruikerservaring hoort hier een inhoudsweergave van 2,5 seconden bij.<br>
-Bij deze website is dat dus goed in orde.<br>
+Bij deze website is dat 1,9, dus goed in orde.<br>
 Stel je voor dat dit wel het geval was geweest, dan had je dit kunnen veranderen door het stylesheet aan te passen of door deze in de html toe te voegen. Hiermee zorg je ervoor dat je extra netwerkverzoeken vermijd.
 
 ### CLS
