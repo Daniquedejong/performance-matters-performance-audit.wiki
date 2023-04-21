@@ -27,7 +27,7 @@ Wat je aan een ongewenste verschuiving kan doen is checken of afbeeldingen wel e
 ### FCP
 FCP betekent First Contentful Paint. FCP meet de tijd vanaf het moment dat de pagina begint te laden tot het moment waarop een deel van de inhoud van de pagina op het scherm wordt weergegeven.<br>
 De FCP van deze website is 1,7. FCP kan tussen de 0 en de 1,8 zitten. Dat zit hier dus goed. <br>
-om deze score te verbeteren zou je de prestatie audit van Lighthouse kunnen uitvoeren en hier vervolgens aan werken.
+Om deze score te verbeteren zou je de prestatie audit van Lighthouse kunnen uitvoeren en hier vervolgens aan werken.
 
 ### SI
 SI betekent Speed Index. Dit is een meetinstrument voor een website. Het bepaalt de laadtijd van zichtbare delen op de pagina. Deze kan je bijvoorbeeld ook zien in Lighthouse. Speed index is belangrijk bij de SEO samen met de TTI en FCP. Hiermee kan je de website optimaliseren.<br>
@@ -35,11 +35,20 @@ De SI van de website is 2,3. Dit is dus niet optimaal. Dit zouden we kunnen verb
 
 ### TBT
 TBT betekent Total Blocking Time. Dit is een meetmethode voor het laden van een pagina. Het meet hoelang het duurt voordat er voorbij een blokkade is.<br> De TBT van deze website is 200 ms. Dit mag tussen de 0 ms en 200 ms zitten. Deze website zit dus op het randje. <br>
-Wat ze hieraan kunnen doen is ongebruikte Javascript code verwijderen, een Lighthouse test doen of de code herstructueren.
+Wat ze hieraan kunnen doen is ongebruikte Javascript code verwijderen, een Lighthouse test doen of de code herstructureren.
 
 ## Test resultaat
 ![Schermafbeelding 2023-04-20 204753](https://user-images.githubusercontent.com/112856683/233459962-7ecd2dff-5037-42dd-945b-4d6be70a1f77.png)
 
 ## Feedback
-Met 2 klasgenoten hebben we gekeken naar mijn performance audit.
+Met 2 klasgenoten hebben we gekeken naar mijn performance audit. We hebben vooral gekeken hoe we de scores kunnen verbeteren.
+
+Bij CLS kreeg ik van Anouk als feedback dat ik de website ook zou kunnen verbeteren door afbeeldingen zonder afmetingen, advertenties, insluitingen en Iframes zonder dimensies, dynamisch geïnjecteerde inhoud te doen en nog meer dingen. 
+
+Bij FCP kreeg ik van Trisjan als feedback dat ik bronnen moet verwijderen die de weergave blokkeren. Ook kan je de belangrijkste Javascript en css code inline doen.
+
+Bij SI kreeg ik als feedback van Anouk dat ik de afbeeldingen kan optimaliseren, serverreactietijd verlagen of CDN gebruiken, dit verdeeld de content over verschillende servers.
+
+Bij TBT kreeg ik als feedback van Trisjan om de impact van code van derden bewerken en verkort de Javascript uitvoeringstijd.
+
 
