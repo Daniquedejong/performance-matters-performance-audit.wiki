@@ -40,4 +40,6 @@ Wat ze hieraan kunnen doen is ongebruikte Javascript code verwijderen, een Light
 ## Test resultaat
 ![Schermafbeelding 2023-04-20 204753](https://user-images.githubusercontent.com/112856683/233459962-7ecd2dff-5037-42dd-945b-4d6be70a1f77.png)
 
+## Feedback
+Met 2 klasgenoten hebben we gekeken naar mijn performance audit.
 
